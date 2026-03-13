@@ -16,7 +16,7 @@ namespace ArgumentOutOf
             }
             finally
             {
-                Console.WriteLine("code complected");
+                Console.WriteLine("code completed successfully");
             }
         }
     }
